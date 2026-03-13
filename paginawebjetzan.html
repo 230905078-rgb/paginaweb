@@ -1,0 +1,283 @@
+<!DOCTY PE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Deportiva</title>
+
+<style>
+*{box-sizing:border-box}
+body{
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#f2f2f2;
+    scroll-behavior:smooth;
+}
+
+/* Barra promo */
+.topbar{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:10px;
+    font-size:14px;
+    letter-spacing:1px;
+}
+
+/* Menú */
+.navbar{
+    background:white;
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    padding:18px 10px;
+    border-bottom:1px solid #ddd;
+    font-weight:bold;
+    position:sticky;
+    top:0;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:black;
+}
+
+.navbar a:hover{ color:#e10600 }
+
+/* Banner */
+.banner{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1556909114-f6e7ad7d3136');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+.banner h1{font-size:46px;margin:0}
+.banner p{font-size:18px;margin:10px 0}
+
+.btn{
+    display:inline-block;
+    margin-top:18px;
+    padding:12px 28px;
+    background:white;
+    color:black;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:4px;
+}
+
+/* Secciones */
+.section{
+    padding:60px 20px;
+    text-align:center;
+    background:white;
+    margin-top:10px;
+}
+
+.section h2{margin-bottom:30px}
+
+/* Productos */
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:230px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    background:white;
+    padding:15px;
+    transition:.2s;
+}
+
+.card:hover{ transform:translateY(-6px) }
+
+.card img{
+    width:100%;
+    border-radius:6px;
+}
+
+.price{
+    font-weight:bold;
+    margin-top:8px;
+}
+
+.discount{
+    color:#e10600;
+    font-weight:bold;
+}
+
+/* Footer */
+.footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px 20px;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+EL MOMENTO ES AHORA: HASTA 30% OFF + 6 MSI
+</div>
+
+<nav class="navbar">
+    <a href="#calzado">CALZADO</a>
+    <a href="#mujer">MUJER</a>
+    <a href="#hombre">HOMBRE</a>
+    <a href="#ninos">NIÑOS</a>
+    <a href="#ofertas">OFERTAS</a>
+</nav>
+
+<section class="banner">
+    <h1>HASTA 30% OFF</h1>
+    <p>En tus favoritos de la temporada</p>
+    <p>Compra fácil y rápido</p>
+    <a href="#ofertas" class="btn">VER OFERTAS</a>
+</section>
+
+<!-- CALZADO -->
+<section class="section" id="calzado">
+<h2>CALZADO DESTACADO</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff">
+<div>Tenis Urbanos</div>
+<div class="price">$1,299 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519">
+<div>Tenis Running Pro</div>
+<div class="price">$1,899 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRELm9ZMO9PYON9znf4YMGC4vAqxqicQEHfhBLRtVtszfsHVk4ffPayUdkNoGkL1lk2I94Zyqpv6T8qqr0NNVpENZFwb7UooCNJ4GO_xPBKa3Gt8hEaF5Vy6wuPTKjIjFCxcJ9d1fc&usqp=CAc">
+<div>Tenis Casual Street</div>
+<div class="price">$1,499 MXN</div>
+</div>
+
+</div>
+</section>
+
+<!-- MUJER -->
+<section class="section" id="mujer">
+<h2>MUJER</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSyt_4Rx97v2SCl-enhP2-jPpnJX9Xptv9keGbNI24A22DgQ-AjxiJ4yUMic1EJiI6ryfPZiFIkC-Tg1pP-vyvKP_sQi62B7jk0T94U8ozceq4FTvU7bbux1l1OoausVUulDby0fH8&usqp=CAc">
+<div>Tenis Mujer Fit</div>
+<div class="price">$1,199 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://mx.crzyoga.com/cdn/shop/files/R584-84-D-1_1512x.jpg?v=1772256606">
+<div>Leggings Deportivos</div>
+<div class="price">$799 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://m.media-amazon.com/images/I/51b3bX9vktL._AC_SX385_.jpg">
+<div>Sudadera Sport</div>
+<div class="price">$999 MXN</div>
+</div>
+
+</div>
+</section>
+
+<!-- HOMBRE -->
+<section class="section" id="hombre">
+<h2>HOMBRE</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR2WLdGDY1P8uuVzyWVv3iJZ6e4iSibpWrCAQFDmSY_S12AkB_76sA_o29VKRaYmLhDYoII4UwK8jLqrQ19kKuWv-cHNF8cIXr2NjfAwoeCufSmnmNORAy9o3XV0YDCqfATZ-ztVSoBtw&usqp=CAc">
+<div>Tenis Air Max</div>
+<div class="price">$2,199 MXN</div>
+</div>
+
+<div class="card">
+<img src="data:image/jpeg;base64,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">
+<div>Playera Training</div>
+<div class="price">$599 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ-MM998GLAAnzcfD9nBt6gbGyvkbIzWWfKuFj_H3iMH5-6xcIMSE5leUp96Al-mje2PB2geeitxxXqmQhfHT-0tr8E7oa3mVRa6o8s0Zpr1_FNFVDPVxks4HZErKfBtw-EW8yPw8E&usqp=CAc">
+<div>Pants Deportivo</div>
+<div class="price">$899 MXN</div>
+</div>
+
+</div>
+</section>
+
+<!-- NIÑOS -->
+<section class="section" id="ninos">
+<h2>NIÑOS</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR7MmM4dHSslwJtcSOE_pO01uh43HqkKk_cQR4ULgTRBJBi5HO22NbckPjNPLr7WFR5cBjX3oEk1-JGyWOwC0358geRsPusr8SHj9ckwAmczbANfHhm058fbPGo_08qUaQW3aDcdPN9&usqp=CAc">
+<div>Tenis Kids Color</div>
+<div class="price">$999 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRIODJyCZryuPzGn3HeGqWPFSD0NXYcYm3iNXJGpu7AjJZyDOmMo6LEODdQRZaCEPmwNoiAWtwujIbgF2fCbz2NwuhEYugFTUZhfJgmut9KIlUTQCqE4V-bfkucW1OH9s_43NZ8wg&usqp=CAc">
+<div>Conjunto Deportivo</div>
+<div class="price">$699 MXN</div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR0yoWKatKDCkaW6aBFscU0riBDqsW_2fxpOZMkWaBJKYSyqGFbV1Hgqc8NaJwWYiTFsAv2vrpOO1NlLwMMW0sp2Mzd-N_e1o3aTotoKj_JfoSe3ryQksUo3eXJqyn0pAZPUZZAtm29&usqp=CAc">
+<div>Sudadera Kids</div>
+<div class="price">$549 MXN</div>
+</div>
+
+</div>
+</section>
+
+<!-- OFERTAS -->
+<section class="section" id="ofertas">
+<h2>OFERTAS ESPECIALES</h2>
+<div class="cards">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5">
+<div>Tenis Pro Running</div>
+<div class="price"><span class="discount">$1,399 MXN</span></div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1549298916-b41d501d3772">
+<div>Tenis Classic</div>
+<div class="price"><span class="discount">$1,099 MXN</span></div>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRqw6qAedLIKNWZy_UDvP24BXyl7QSsYD4SF9pwItLnMEWelPPZrzMqv2LU7xM4iHOKQR3elgQvk21Ni_L9zEQCI0IPW8oN7uOBmmwimY6iczLuAdnWURmZBFPYMHH2fRYFQC6PT3o&usqp=CAc">
+<div>Mochila Deportiva</div>
+<div class="price"><span class="discount">$499 MXN</span></div>
+</div>
+
+</div>
+</section>
+
+<footer class="footer">
+© 2026 Tienda Deportiva | Envíos a todo México
+</footer>
+
+</body>
+</html>
